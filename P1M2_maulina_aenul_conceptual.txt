@@ -1,0 +1,17 @@
+1. latar belakang adanya bagging dan cara kerja bagging
+
+Bagging adalah singkatan dari Bootstrap Aggregating. 
+Latar belakang bagging: Kadang model tunggal, seperti Decision Tree, tidak stabil dan mudah salah prediksi jika data sedikit berubah atau ada outlier. 
+Untuk mengatasi hal ini, bagging dikembangkan sebagai metode untuk meningkatkan akurasi dan stabilitas model dengan membangun beberapa model dari subset acak data. 
+Setiap model dilatih secara terpisah, kemudian hasilnya digabung—untuk klasifikasi menggunakan voting mayoritas, dan untuk regresi menggunakan rata-rata.
+
+2.  cara kerja algoritma Random Forest dengan algoritma boosting yang dipilih
+
+> Random Forest : banyak pohon paralel, fokus stabilitas, kurangi kesalahan akibat variasi data.
+> Boosting : pohon berurutan, fokus akurasi, perbaiki kesalahan pohon sebelumnya.
+
+3. apa itu Cross Validation
+
+Cross validation adalah cara untuk mengukur seberapa baik model bekerja dengan membagi data menjadi beberapa bagian. 
+Model dilatih di sebagian data, lalu diuji di bagian lain, dan proses ini diulang hingga semua bagian pernah diuji. 
+Hasilnya digabung supaya kita dapat perkiraan performa model yang lebih akurat daripada cuma menguji sekali.
